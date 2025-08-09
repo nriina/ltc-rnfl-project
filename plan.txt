@@ -1,0 +1,17 @@
+Okay heres what this project folder organization will be
+
+
+rnfl_dynamics:
+- data folder
+- model folder
+- code folder
+
+In the code folder we will have the following separate scrips
+1. make new model
+    node and ltc separate files?
+2. Train model using input file path
+    separate code for node and ltc?
+download model:
+    - we can do the investigation from my own laptop
+
+3. helper functions
